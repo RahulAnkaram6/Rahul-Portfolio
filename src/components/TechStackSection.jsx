@@ -9,40 +9,15 @@ const TechStackSection = () => {
   });
 
   const techStack = [
-    {
-      name: 'React',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
-      color: '#61DAFB'
+     {
+      name: 'EC2',
+      image: 'https://cdn.jsdelivr.net/npm/aws-icons@latest/icons/architecture-service/AmazonEC2.svg',
+      color: '#4DABCF'
     },
     {
-      name: 'JavaScript',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
-      color: '#F7DF1E'
-    },
-    {
-      name: 'HTML5',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg',
-      color: '#E34F26'
-    },
-    {
-      name: 'CSS3',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg',
-      color: '#1572B6'
-    },
-    {
-      name: 'Python',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg',
-      color: '#3776AB'
-    },
-    {
-      name: 'Node.js',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
-      color: '#339933'
-    },
-    {
-      name: 'MongoDB',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg',
-      color: '#47A248'
+    name: 'S3 Bucket',
+    image: 'https://cdn.jsdelivr.net/npm/aws-icons@latest/icons/resource/AmazonSimpleStorageServiceDirectorybucket.svg',
+    color: '#181717'
     },
     {
       name: 'Git',
@@ -50,45 +25,30 @@ const TechStackSection = () => {
       color: '#F05032'
     },
     {
-      name: 'GitHub',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg',
-      color: '#181717'
+      name: 'RDS',
+      image : 'https://cdn.jsdelivr.net/npm/aws-icons@latest/icons/architecture-service/AmazonRDS.svg',
+      color: '#F05032'
+    },
+    {
+      name: 'Lamda',
+      image : 'https://cdn.jsdelivr.net/npm/aws-icons@latest/icons/architecture-service/AWSLambda.svg',
+      color: '#F05032'
+    },
+    {
+      name: 'Route 53',
+      image : 'https://cdn.jsdelivr.net/npm/aws-icons@latest/icons/architecture-service/AmazonRoute53.svg',
+      color: '#F05032'
+    },
+    {
+    name: 'GitHub',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg',
+    color: '#181717'
     },
     {
       name: 'VS Code',
       image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg',
       color: '#007ACC'
     },
-    {
-      name: 'Vite',
-      image: 'https://vitejs.dev/logo.svg',
-      color: '#646CFF'
-    },
-    {
-      name: 'Tailwind CSS',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg',
-      color: '#06B6D4'
-    },
-    {
-      name: 'npm',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg',
-      color: '#CB3837'
-    },
-    {
-      name: 'Express.js',
-      image: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg',
-      color: '#000000'
-    },
-    {
-      name: 'Pandas',
-      image: 'https://pandas.pydata.org/static/img/pandas_mark.svg',
-      color: '#130654'
-    },
-    {
-      name: 'NumPy',
-      image: 'https://numpy.org/images/logo.svg',
-      color: '#4DABCF'
-    }
   ];
 
   // Duplicate the array to create seamless scrolling
@@ -131,7 +91,7 @@ const TechStackSection = () => {
             Tech Stack
           </h2>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto">
-            Technologies and tools I use to bring ideas to life and build amazing applications.
+            Technologies and tools I use to bring ideas to life and build.
           </p>
         </motion.div>
 
@@ -207,9 +167,9 @@ const TechStackSection = () => {
           className="grid grid-cols-2 md:grid-cols-3 gap-6 mt-20"
         >
           {[
-            { number: '16', label: 'Technologies' },
-            { number: '6', label: 'Categories' },
-            { number: '24/7', label: 'Learning' }
+            // { number: '16', label: 'Technologies' },
+            // { number: '6', label: 'Categories' },
+            // { number: '24/7', label: 'Learning' }
           ].map((stat, index) => (
             <motion.div
               key={index}
@@ -236,7 +196,7 @@ const TechStackSection = () => {
         >
           <h3 className="text-2xl font-bold text-white mb-6">Categories</h3>
           <div className="flex flex-wrap justify-center gap-3">
-            {['Frontend', 'Backend', 'Programming', 'Data Science', 'Tools', 'Build Tools'].map((category, index) => (
+            {['Tools', 'Build Tools'].map((category, index) => (
               <motion.span
                 key={category}
                 initial={{ opacity: 0, scale: 0.8 }}

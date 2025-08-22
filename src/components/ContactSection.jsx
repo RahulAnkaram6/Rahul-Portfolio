@@ -59,8 +59,8 @@ const ContactSection = () => {
     {
       icon: Mail,
       title: 'Email',
-      value: 'swagatamandal16029@gmail.com',
-      link: 'mailto:swagatamandal16029@gmail.com'
+      value: 'ankaramrahul8@gmail.com',
+      link: 'mailto:ankaramrahul8@gmail.com'
     },
     {
       icon: MapPin,
@@ -74,13 +74,13 @@ const ContactSection = () => {
     {
       icon: Github,
       name: 'GitHub',
-      url: 'https://github.com/Hacknova49',
+      url: 'https://github.com/RahulAnkaram6',
       color: 'hover:text-gray-400'
     },
     {
       icon: Linkedin,
       name: 'LinkedIn',
-      url: 'https://www.linkedin.com/in/swagata-mandal49?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
+      url: 'https://www.linkedin.com/in/rahul-ankaram-rahul-ankaram-9356b3211?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
       color: 'hover:text-blue-400'
     }
   ];

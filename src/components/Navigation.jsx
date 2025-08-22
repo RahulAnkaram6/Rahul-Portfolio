@@ -25,9 +25,9 @@ const Navigation = () => {
   ];
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/Hacknova49', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/swagata-mandal49?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app', label: 'LinkedIn' },
-    { icon: Mail, href: 'mailto:swagatamandal16029@gmail.com', label: 'Email' },
+    { icon: Github, href: 'https://github.com/RahulAnkaram6', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/rahul-ankaram-rahul-ankaram-9356b3211?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app', label: 'LinkedIn' },
+    { icon: Mail, href: 'mailto:ankaramrahul8@gmail.com', label: 'Email' },
   ];
 
   return (
@@ -45,7 +45,7 @@ const Navigation = () => {
               whileHover={{ scale: 1.05 }}
               className="text-white font-bold text-xl"
             >
-              HACKNOVA
+              Rahul Ankaram
             </motion.div>
 
             {/* Desktop Navigation */}

@@ -20,16 +20,15 @@ const Footer = () => {
               transition={{ duration: 0.6 }}
               className="text-2xl font-bold text-white"
             >
-              HACKNOVA
+              Rahul Ankaram
             </motion.h3>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
               className="max-w-md text-gray-400"
-            >
-              Second-year college student exploring programming and technology. 
-              Building projects and learning new skills on the path to becoming a data scientist.
+            > 
+              Building projects and learning new skills on the path to becoming a Cloud Engineer.
             </motion.p>
           </div>
 
@@ -83,7 +82,7 @@ const Footer = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="space-y-2 text-gray-400"
             >
-              <p>swagatamandal16029@gmail.com</p>
+              <p>ankaramrahul8@gmail.com</p>
               <p>India</p>
             </motion.div>
           </div>

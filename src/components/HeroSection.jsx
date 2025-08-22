@@ -71,7 +71,7 @@ const HeroSection = () => {
         >
           <div className="flex justify-center items-center h-32 sm:h-48 md:h-64">
             <TextPressure
-              text="HACKNOVA"
+              text="RAHUL ANKARAM"
               flex={true}
               alpha={false}
               stroke={false}
@@ -91,11 +91,10 @@ const HeroSection = () => {
           className="mb-8"
         >
           <h2 className="mb-4 text-xl font-light text-gray-300 sm:text-2xl md:text-3xl lg:text-4xl">
-            Second Year Student & Aspiring Data Scientist
+             Aspiring Cloud Engineer
           </h2>
           <p className="mx-auto max-w-3xl text-base leading-relaxed text-gray-400 sm:text-lg md:text-xl">
-            Exploring the world of programming and technology while building my path towards data science. 
-            Passionate about learning, problem-solving, and creating meaningful projects.
+             Exploring the world of cloud computing and DevOps while building a strong foundation in AWS technologies. Passionate about automation, problem-solving, and deploying scalable, reliable infrastructure.
           </p>
         </motion.div>
 

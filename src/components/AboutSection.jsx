@@ -4,7 +4,7 @@ import { useInView } from 'react-intersection-observer';
 import { Card, CardContent, CardHeader, CardTitle } from './ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs';
 import TiltedCard from '../TiltedCard/TiltedCard';
-import img1 from '../img/img1.JPG';
+import img1 from '../../src/img/profile.jpg'
 import { User, Briefcase, GraduationCap, Heart } from 'lucide-react';
 
 const AboutSection = () => {
@@ -37,12 +37,12 @@ const AboutSection = () => {
   };
 
   const skills = [
-    { name: 'JavaScript', level: 85 },
-    { name: 'React', level: 80 },
-    { name: 'HTML/CSS', level: 90 },
-    { name: 'Python', level: 75 },
-    { name: 'Node.js', level: 70 },
-    { name: 'MongoDB', level: 65 },
+    { name: 'RDS', level: 85 },
+    { name: 'AWS', level: 80 },
+    { name: 'LAMDA', level: 90 },
+    { name: 'TERRAFORM', level: 75 },
+    { name: 'GIT', level: 70 },
+    { name: 'JENKINS', level: 65 },
   ];
 
   const experiences = [
@@ -80,7 +80,7 @@ const AboutSection = () => {
             About Me
           </h2>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto">
-            Passionate developer with a love for creating innovative solutions and beautiful user experiences.
+Passionate cloud engineer with a love for building scalable solutions and optimizing cloud infrastructure to deliver reliable and efficient user experiences.
           </p>
         </motion.div>
 
@@ -89,8 +89,8 @@ const AboutSection = () => {
             <div className="flex justify-center">
               <TiltedCard
                 imageSrc={img1}
-                altText="Swagata Mandal"
-                captionText="Swagata Mandal"
+                altText="Rahul Ankaram"
+                captionText="Rahul Ankaram"
                 containerHeight="400px"
                 containerWidth="350px"
                 imageHeight="400px"
@@ -113,22 +113,22 @@ const AboutSection = () => {
               </CardHeader>
               <CardContent className="text-gray-300">
                 <p className="mb-4">
-                  I'm a passionate second-year college student exploring various technologies and programming languages. 
-                  I love experimenting with different tools and frameworks, and my ultimate goal is to become a data scientist. 
-                  I'm constantly learning and building projects to expand my skills.
+                  I am currently pursuing a specialized course in AWS and DevOps, focused on building strong foundational and practical skills in cloud computing, infrastructure automation, and continuous deployment.
+I have knowledge about AWS services such as EC2, S3, IAM, and VPC, as well as DevOps tools like Git, Docker, Terraform, and CI/CD pipelines.
+Driven by curiosity and a passion for technology, I am continuously working on cloud-based projects to sharpen my expertise and aim to become a proficient Cloud & DevOps Engineer.
                 </p>
                 <div className="grid grid-cols-2 gap-4 text-sm">
                   <div>
-                    <strong>Location:</strong> India
+                    <strong>Location:</strong> Maharashtra, Solapur
                   </div>
                   <div>
-                    <strong>Education:</strong> Second Year Student
+                    <strong>Education:</strong> B.Tech in CSE
                   </div>
                   <div>
-                    <strong>Email:</strong> swagatamandal16029@gmail.com
+                    <strong>Email:</strong> ankaramrahul8@gmail.com
                   </div>
                   <div>
-                    <strong>Goal:</strong> Data Scientist
+                    <strong>Goal:</strong> Cloud Engineer
                   </div>
                 </div>
               </CardContent>
@@ -201,7 +201,7 @@ const AboutSection = () => {
             <TabsContent value="interests" className="mt-8">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {[
-                  { icon: GraduationCap, title: 'Data Science', desc: 'Learning machine learning, statistics, and data analysis techniques' },
+                  { icon: GraduationCap, title: 'Cloud Engineer', desc: 'Learning machine learning, statistics, and data analysis techniques' },
                   { icon: Heart, title: 'Problem Solving', desc: 'Enjoying coding challenges and algorithmic problem solving' },
                   { icon: User, title: 'Continuous Learning', desc: 'Always exploring new technologies and frameworks' }
                 ].map((interest, index) => (

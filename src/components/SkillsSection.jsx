@@ -22,53 +22,30 @@ const SkillsSection = () => {
 
   const skillCategories = [
     {
-      icon: Code,
-      title: 'Frontend Development',
-      skills: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS', 'Responsive Design'],
+      icon: Cloud,
+      title: 'Aws Services',
+      skills: ['Ec2', 'Vpc', 'Rds', 'S3', 'Auto Scaling', 'Load Blancer'],
       color: 'from-blue-500 to-cyan-500'
-    },
-    {
-      icon: Database,
-      title: 'Programming Languages',
-      skills: ['JavaScript', 'Python', 'HTML', 'CSS', 'JSX', 'Markdown'],
-      color: 'from-green-500 to-emerald-500'
-    },
-    {
-      icon: Database,
-      title: 'Data Science & ML',
-      skills: ['Python', 'Statistics', 'Data Analysis', 'Machine Learning', 'Pandas', 'NumPy'],
-      color: 'from-purple-500 to-violet-500'
     },
     {
       icon: Smartphone,
       title: 'Development Tools',
-      skills: ['Git', 'GitHub', 'VS Code', 'Vite', 'npm', 'Package Management'],
+      skills: ['Git', 'GitHub', 'VS Code', 'Package Management'],
       color: 'from-pink-500 to-rose-500'
     },
     {
-      icon: Cloud,
+      icon: Zap,
+      title: 'Devops',
+      skills: ['CI/CD','Jenkins','Git','Docker','Terraform'],
+      color: 'from-orange-500 to-amber-500'
+    },
+    {
+      icon: Shield,
       title: 'Learning & Projects',
       skills: ['Personal Projects', 'Online Courses', 'Documentation', 'Tutorials', 'Practice'],
       color: 'from-orange-500 to-amber-500'
     },
-    {
-      icon: Palette,
-      title: 'Problem Solving',
-      skills: ['Algorithms', 'Data Structures', 'Competitive Programming', 'Debugging', 'Logic'],
-      color: 'from-indigo-500 to-blue-500'
-    },
-    {
-      icon: Zap,
-      title: 'Web Development',
-      skills: ['React', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'JSON'],
-      color: 'from-yellow-500 to-orange-500'
-    },
-    {
-      icon: Shield,
-      title: 'Academic Focus',
-      skills: ['Computer Science', 'Mathematics', 'Statistics', 'Research', 'Analysis'],
-      color: 'from-red-500 to-pink-500'
-    }
+
   ];
 
   const containerVariants = {
@@ -190,9 +167,9 @@ const SkillsSection = () => {
           className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16"
         >
           {[
-            { number: '4+', label: 'Projects Built' },
-            { number: '2', label: 'Years Learning' },
-            { number: '15+', label: 'Technologies' },
+            { number: '3+', label: 'Projects Built' },
+            { number: '10+', label: 'Tools' },
+            { number: '100%', label: 'Learning' },
             { number: '100%', label: 'Dedication' }
           ].map((stat, index) => (
             <motion.div

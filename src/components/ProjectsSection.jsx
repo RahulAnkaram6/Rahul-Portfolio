@@ -17,45 +17,41 @@ const ProjectsSection = () => {
   const projects = [
     {
       id: 1,
-      title: 'Resume Maker',
-      description: 'A comprehensive resume builder application that allows users to create professional resumes with customizable templates and real-time preview.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop',
+      title: 'Node.js Application Deployment Using AWS EC2 & Nginx',
+      description: 'This project demostrates a cloud-based deploying of a Node.js application on an AWS EC2 instance,with Nginx configured as a reverse proxy and PM2 managing the application process for high availability and performance and secure HTTP access.',
+      image: 'https://miro.medium.com/v2/resize:fit:539/1*HDCTLHmk5o51D8E6Tf2Fvg.png',
       category: 'fullstack',
-      technologies: ['React', 'Node.js', 'MongoDB', 'Express'],
-      github: 'https://github.com/Hacknova49/Resume-Maker',
-      demo: 'https://github.com/Hacknova49/Resume-Maker',
+      technologies: ['AWS EC2','Nginx'],
+      github: 'https://github.com/RahulAnkaram6/node.js',
+      demo: 'https://github.com/RahulAnkaram6/node.js',
       featured: true
     },
     {
       id: 2,
-      title: 'Language Translator',
-      description: 'A multi-language translation application that supports real-time text translation between multiple languages with a user-friendly interface.',
-      image: 'https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=600&h=400&fit=crop',
+      title: 'Auto Scaling With Load Balancer',
+      description: ' This project demonstrates how to deploy a three-part web application on AWS using Amazon EC2, Application Load Balancer (ALB), and Auto Scaling Groups (ASGs). Each route—Home, Mobile, and Laptop—is served by its own scalable EC2 group, with the ALB directing traffic based on URL paths.',
+      image: 'https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F3i2x28xkehn44mmfj3t1.png',
       category: 'frontend',
-      technologies: ['React', 'JavaScript', 'API Integration', 'CSS'],
-      github: 'https://github.com/Hacknova49/Language-Translator',
-      demo: 'https://github.com/Hacknova49/Language-Translator',
+      technologies: ['EC2','ALB','ASGs'],
+      github: 'https://github.com/RahulAnkaram6/Auto-Scaling-With-Load-Balancer-Deployment',
+      demo: 'https://github.com/RahulAnkaram6/Auto-Scaling-With-Load-Balancer-Deployment',
       featured: true
     },
     {
       id: 3,
-      title: 'Portfolio Website',
-      description: 'My personal portfolio website built with React, Vite, and Tailwind CSS. Showcases my projects, skills, and contact information in a modern, interactive design.',
+      title: 'Registration Form Deployement',
+      description: 'This project demonstrates the deployment of a user registration form using a LEMP Stack (Linux, Nginx, MySQL, PHP) on AWS EC2 instance. The form allows users to submit data, which is securely stored in a MySQL Database.',
       image: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop',
       category: 'frontend',
-      technologies: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
-      github: 'https://github.com/Hacknova49/portfolio',
-      demo: 'https://github.com/Hacknova49/portfolio',
+      technologies: ['Ec2', 'Mysql', 'PHP', 'Nginx'],
+      github: 'https://github.com/RahulAnkaram6/Registration-form-depolyment',
+      demo: 'https://github.com/RahulAnkaram6/Registration-form-depolyments',
       featured: true
     }
   ];
 
   const categories = [
     { id: 'all', name: 'All Projects' },
-    { id: 'fullstack', name: 'Full Stack' },
-    { id: 'frontend', name: 'Frontend' },
-    { id: 'algorithms', name: 'Algorithms' },
-    { id: 'development', name: 'Development' }
   ];
 
   const filteredProjects = filter === 'all' 
