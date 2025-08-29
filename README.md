@@ -182,11 +182,6 @@ VITE_APP_DESCRIPTION=Cloud Engineer & DevOps Enthusiast
 
 ---
 
-## 📜 License
-
-This project is licensed under the [MIT License](LICENSE)
-
----
 
 ## 📬 Contact Me
 
@@ -196,9 +191,8 @@ This project is licensed under the [MIT License](LICENSE)
 
 ---
 
-Built with ❤️ by **Rahul Ankaram**
+Built with ❤️ by **Rahul Ankaram** lets make it!
 
----
 
-Would you like screenshots added step by step in this README, or a PDF version too?
+
 
